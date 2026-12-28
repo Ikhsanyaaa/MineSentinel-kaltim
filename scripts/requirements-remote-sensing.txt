@@ -1,0 +1,8 @@
+numpy
+matplotlib
+shapely
+geopandas
+rasterio
+scipy
+# Optional for USE_GEE=True or the --gee command-line option:
+# earthengine-api
